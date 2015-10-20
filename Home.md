@@ -9,7 +9,7 @@ Introduction:
 --------------------------------------------------------------------------------------------------------------
 What is the problem?  
 What are the use cases?  
-Our domain is pokemasters.me
+Our domain is pokemasters.me. We wanted to make a better information look up for pokemon games by making existing websites easier to read and more user friendly.
 
 Design: 
 --------------------------------------------------------------------------------------------------------------
