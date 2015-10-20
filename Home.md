@@ -2,7 +2,7 @@ Welcome to the cs373-pokemon wiki!
 
 Title:
 --------------------------------------------------------------------------------------------------------------
-Group Name: Pokemasters</br>
+Group Name: Pokemasters  
 Group Members: Tucker Long, Robinson Nguyen, Joao Marcos Eloy, David Toth, Brett Kercher
 
 Introduction:
