@@ -7,15 +7,15 @@ Group Members: Tucker Long, Robinson Nguyen, Joao Marcos Eloy, David Toth, Brett
 
 Introduction:
 --------------------------------------------------------------------------------------------------------------
-What is the problem?
-What are the use cases?
+What is the problem?  
+What are the use cases?  
 Our domain is pokemasters.me
 
 Design: 
 --------------------------------------------------------------------------------------------------------------
-RESTful API
-DB models
-We current have three models, Pokemon, moves, and location. Pokemon comprises of attributes describing the type, stats, egg group, and evolution chain. The moves have power, elemental type, accuracy, PP(power points),and attack type. The locations have routes, region, and generations.
+RESTful API  
+DB models  
+We current have three models, Pokemon, moves, and location. Pokemon comprises of attributes describing the type, stats, egg group, and evolution chain. The moves have power, elemental type, accuracy, PP(power points),and attack type. The locations have routes, region, and generations.  
 
 http://yuml.me/diagram/scruffy/class/draw
 [Moves|Element Type; Attack Type; Accuracy; PP; Power]
