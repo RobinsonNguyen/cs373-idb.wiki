@@ -16,7 +16,7 @@ Design:
 RESTful API  
 DB models  
 We current have three models, Pokemon, moves, and location. Pokemon comprises of attributes describing the type, stats, egg group, and evolution chain. The moves have power, elemental type, accuracy, PP(power points),and attack type. The locations have routes, region, and generations.  
-
+http://docs.pokemonproject.apiary.io/#  
 http://yuml.me/diagram/scruffy/class/draw
 [Moves|Element Type; Attack Type; Accuracy; PP; Power]
 [Pokemon|type;stats;egg group;evolution chain]<>-1..4>[Moves]
