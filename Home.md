@@ -1,12 +1,18 @@
-Welcome to the cs373-pokemon wiki!
+Welcome to the PokeMasters Wiki!
 
-Title:
---------------------------------------------------------------------------------------------------------------
-Group Name: Pokemasters  
-Group Members: Tucker Long, Robinson Nguyen, Joao Marcos Eloy, David Toth, Brett Kercher
+**Title:**
+==============================================================================
+**Group Name:** Pokemasters  
 
-Introduction:
---------------------------------------------------------------------------------------------------------------
+**Group Members:** 
+ * Tucker Long
+ * Robinson Nguyen
+ * Joao Marcos Eloy
+ * David Toth
+ * Brett Kercher
+
+**Introduction:**
+==============================================================================
 What is the problem?  
 What are the use cases?  
 Our domain is pokemasters.me. We wanted to make a better information look up for pokemon games by making existing websites easier to read and more user friendly.
