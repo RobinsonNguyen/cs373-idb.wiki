@@ -21,6 +21,8 @@ We currently have three models:
  * Moves
  * Locations
 
+------
+
 #### Pokemon
 The Pokemon model has several attributes including:
 * Name
@@ -62,8 +64,13 @@ A Pokemon can learn many moves if certain conditions are met. Moves are learned 
 ##### Locations
 This is a list of locations, or routes, that a Pokemon can be found in. Pokemon can be found in several different routes, or none at all. If they can’t be found in any route, it must be obtained in some special way.
 
+---
+
 #### Moves
 The moves have power, elemental type, accuracy, PP(power points),and attack type. 
+
+---
+
 #### Locations
 The locations have routes, region, and generations.  
 
