@@ -1,0 +1,1 @@
+In our homepage we have a video to make it flashy and a navigation bar for pokemon, moves, and routes which all link to a pokemon, moves, and routes index page respectively.
