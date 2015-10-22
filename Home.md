@@ -10,7 +10,3 @@ Welcome to the PokeMasters Wiki!
  * Joao Marcos Eloy
  * David Toth
  * Brett Kercher
-
-Tests: unit tests of the models
---------------------------------------------------------------------------------------------------------------
-
