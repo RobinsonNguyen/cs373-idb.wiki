@@ -1,6 +1,6 @@
 Welcome to the PokeMasters Wiki!
 
-**Title:**
+**PokeMasters**
 ==============================================================================
 **Group Name:** Pokemasters  
 
